@@ -1,0 +1,6 @@
+streamlit
+playwright
+pyyaml
+requests
+beautifulsoup4
+pypdf
